@@ -1,0 +1,27 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.png
+include *.svg
+include *.txt
+recursive-include avl_website *.css
+recursive-include avl_website *.csv
+recursive-include avl_website *.gif
+recursive-include avl_website *.html
+recursive-include avl_website *.ico
+recursive-include avl_website *.jpeg
+recursive-include avl_website *.jpg
+recursive-include avl_website *.js
+recursive-include avl_website *.json
+recursive-include avl_website *.md
+recursive-include avl_website *.mp3
+recursive-include avl_website *.mp4
+recursive-include avl_website *.png
+recursive-include avl_website *.py
+recursive-include avl_website *.svg
+recursive-include avl_website *.txt
+recursive-include avl_website *.webp
+recursive-include avl_website *.woff
+recursive-include avl_website *.woff2
+recursive-exclude avl_website *.pyc

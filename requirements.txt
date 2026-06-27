@@ -1,0 +1,1 @@
+# avl_website ships only a static website; no python dependencies.
